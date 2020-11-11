@@ -41,5 +41,7 @@ Dengan asumsi bahwa requirements di atas telah terpenuhi berikut adalah langkah-
       
    Selamat CodeIgniter sudah terdeploy dan siap digunakan !
    
+   Untuk mengakses halaman buka alamat ```localhost:8080```
+   
 ### Kesimpulan
 CodeIgniter adalah framework yang dapat digunakan untuk mempercepat dan mempermudah jalannya suatu pekerjaan. CodeIgniter memiliki model MVC (Model, View, Controller) untuk membangun web dinamis menggunakan PHP. Selain ringan, cepat dan dokumentasi penggunaannya lengkap, CodeIgniter juga mudah untuk dipasang.
